@@ -1,0 +1,514 @@
+/* ==========================================================================
+   KICKSHUB — RESPONSIVE
+   Desktop → 1024 → 960 → 768 → 640 → 400 / 320
+   ========================================================================== */
+
+/* ---------- ≤ 1080px ---------- */
+@media (max-width: 1080px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .foot-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+}
+
+/* ---------- ≤ 960px : tablet / big phone ---------- */
+@media (max-width: 960px) {
+  .nav {
+    display: none;
+  }
+
+  .burger {
+    display: grid;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .hero-visual {
+    min-height: 0;
+    padding-top: 10px;
+  }
+
+  .hero-img {
+    width: min(480px, 94%);
+  }
+
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .summary {
+    position: static;
+  }
+
+  .checkout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .why-left {
+    position: static;
+  }
+
+  .pdp {
+    grid-template-columns: 1fr;
+  }
+
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .about-figure {
+    order: -1;
+  }
+
+  .about-figure img {
+    aspect-ratio: 16 / 11;
+  }
+
+  .how-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-methods {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pdp-panels {
+    grid-template-columns: 1fr;
+  }
+
+  .info-panel {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .info-panel:last-child {
+    border-bottom: 0;
+  }
+}
+
+/* ---------- ≤ 768px ---------- */
+@media (max-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .cat-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .topbar-in {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .topbar-right {
+    display: none;
+  }
+
+  .hero-meta {
+    margin-top: 32px;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .toolbar-search {
+    min-width: 0;
+  }
+
+  .toolbar-controls {
+    flex-wrap: wrap;
+  }
+
+  .toolbar-controls select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .section-head h2 {
+    font-size: clamp(1.9rem, 7vw, 2.4rem);
+  }
+
+  .cta-watermark {
+    font-size: 5.2rem;
+  }
+}
+
+/* ---------- ≤ 640px : phones ---------- */
+@media (max-width: 640px) {
+  .header-in {
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .p-body {
+    padding: 12px 12px 14px;
+  }
+
+  .p-name {
+    font-size: 0.94rem;
+  }
+
+  .p-price {
+    font-size: 1rem;
+  }
+
+  .p-rate .mono {
+    display: none;
+  }
+
+  .cat-card {
+    aspect-ratio: 1 / 1.05;
+  }
+
+  .cat-text {
+    left: 14px;
+    right: 14px;
+    bottom: 12px;
+  }
+
+  .cat-arrow {
+    width: 34px;
+    height: 34px;
+  }
+
+  .why-item {
+    grid-template-columns: 38px 1fr 46px;
+    gap: 12px;
+    padding: 22px 0;
+  }
+
+  .why-ic {
+    width: 46px;
+    height: 46px;
+  }
+
+  .stat-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 26px 12px;
+  }
+
+  .stat:nth-child(odd) {
+    border-left: 0;
+  }
+
+  .how-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .how-card {
+    padding: 22px 18px;
+  }
+
+  .contact-form {
+    padding: 20px 18px;
+  }
+
+  .side-card {
+    padding: 18px;
+  }
+
+  .faq {
+    padding: 2px 16px;
+  }
+
+  .faq summary {
+    font-size: 0.94rem;
+  }
+
+  .cart-row {
+    grid-template-columns: 72px 1fr;
+    grid-template-areas:
+      "media info"
+      "controls controls";
+    gap: 12px;
+  }
+
+  .cr-media {
+    grid-area: media;
+    width: 72px;
+    height: 72px;
+  }
+
+  .cr-info {
+    grid-area: info;
+  }
+
+  .cr-controls {
+    grid-area: controls;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .checkout-form {
+    padding: 22px 18px;
+  }
+
+  .summary {
+    padding: 20px 18px;
+  }
+
+  .foot-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 44px 0 34px;
+  }
+
+  /* More breathing room from the screen edge on phones */
+  .footer .container {
+    padding-left: max(20px, env(safe-area-inset-left));
+    padding-right: max(20px, env(safe-area-inset-right));
+  }
+
+  .foot-brand p {
+    max-width: none;
+  }
+
+  .foot-bottom-in {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    line-height: 1.5;
+  }
+
+  /* Not enough room to float the product card over the shoe on phones —
+     stack it under the image so the sneaker stays fully visible. */
+  .hero-visual {
+    display: block;
+    padding-top: 0;
+  }
+
+  .hero-stage {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 260px;
+  }
+
+  .hero-img {
+    width: min(400px, 88%);
+    margin-inline: auto;
+  }
+
+  .hero-shape {
+    width: min(330px, 78%);
+  }
+
+  .hero-tag {
+    position: static;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    width: 100%;
+    min-width: 0;
+    margin-top: 18px;
+    box-shadow: var(--shadow-md);
+  }
+
+  .hero-tag-row {
+    margin-top: 0;
+  }
+
+  .spin-badge {
+    top: -6px;
+    right: -4px;
+    width: 78px;
+  }
+
+  .toast-wrap {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .empty {
+    padding: 54px 20px;
+  }
+
+  .empty h3 {
+    font-size: 1.6rem;
+  }
+
+  .success-panel {
+    padding: 44px 22px;
+  }
+
+  .success-panel h2 {
+    font-size: 2rem;
+  }
+}
+
+/* ---------- ≤ 360px : very small phones (320 / 360) ----------
+   Single-column product & category cards so names, ratings, prices
+   and quick-add controls have room to breathe. */
+@media (max-width: 360px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  /* Full-width card: wider image, roomier text */
+  .p-media {
+    aspect-ratio: 4 / 3;
+  }
+
+  .p-body {
+    padding: 14px 16px 16px;
+  }
+
+  .p-name {
+    font-size: 1.05rem;
+  }
+
+  .p-price {
+    font-size: 1.12rem;
+  }
+
+  /* Rating count fits again at full width */
+  .p-rate .mono {
+    display: inline;
+  }
+
+  /* Quick add sits as a slim bar at the bottom of the image */
+  .p-quick {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    gap: 6px;
+  }
+
+  .p-quick-btn {
+    padding: 10px;
+    font-size: 0.84rem;
+  }
+
+  /* Keep the size tray short so the shoe stays visible */
+  .p-quick-sizes {
+    max-height: 104px;
+    padding: 9px;
+  }
+
+  .cat-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .cat-card {
+    aspect-ratio: 16 / 10;
+  }
+
+  .cat-text h3 {
+    font-size: 1.5rem;
+  }
+}
+
+/* ---------- ≤ 400px : small phones ---------- */
+@media (max-width: 400px) {
+  body {
+    font-size: 15px;
+  }
+
+  .display {
+    letter-spacing: 0;
+  }
+
+  .hero-ctas .btn,
+  .cta-btns .btn {
+    width: 100%;
+  }
+
+  .p-quick-sizes .size-sm {
+    min-width: 37px;
+    padding: 8px 4px;
+    font-size: 0.72rem;
+  }
+
+  .size-pill {
+    min-width: 46px;
+  }
+
+  .pdp-actions .btn {
+    min-width: 100%;
+  }
+
+  .pdp-actions .qty {
+    width: 100%;
+  }
+
+  .pdp-actions .qty-btn {
+    flex: 1;
+  }
+
+  .steps li:not(:last-child)::after {
+    width: 14px;
+    margin: 0 7px;
+  }
+
+  .steps li {
+    font-size: 0.6rem;
+  }
+
+  .btn {
+    padding: 14px 20px;
+    font-size: 0.9rem;
+  }
+
+  .toolbar-controls {
+    flex-direction: column;
+  }
+
+  .toolbar-controls select {
+    width: 100%;
+  }
+
+  .chips {
+    gap: 7px;
+  }
+
+  .chip {
+    padding: 8px 14px;
+    font-size: 0.66rem;
+  }
+}
+
+/* ---------- ≥ 1440px : large desktop ---------- */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1320px;
+  }
+}

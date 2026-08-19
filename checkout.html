@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | KicksHub Ghana</title>
+  <meta name="description" content="Complete your KicksHub order. Enter your delivery details and place your order via WhatsApp — pay on delivery, no card required.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KicksHub">
+  <meta property="og:title" content="Checkout | KicksHub">
+  <meta property="og:description" content="Two steps from new kicks — your details, then WhatsApp.">
+  <meta property="og:image" content="https://images.pexels.com/photos/28645957/pexels-photo-28645957.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=630">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141519'/%3E%3Crect x='9' y='9' width='46' height='46' rx='9' fill='%23d8f23a'/%3E%3Ctext x='32' y='45' font-family='Arial Black, Arial' font-size='34' font-weight='900' text-anchor='middle' fill='%23141519'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header" data-active="checkout"></div>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="crumb-sep" aria-hidden="true">/</span>
+        <a href="cart.html">Cart</a>
+        <span class="crumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page">Checkout</span>
+      </nav>
+
+      <header class="page-head" data-reveal>
+        <h1>Checkout</h1>
+        <ol class="steps" aria-label="Order progress">
+          <li class="done">Cart</li>
+          <li class="current" aria-current="step">Your details</li>
+          <li>WhatsApp</li>
+        </ol>
+      </header>
+
+      <!-- ================= Checkout form + summary ================= -->
+      <div id="checkout-wrap">
+        <div class="checkout-grid">
+          <form class="checkout-form" id="checkoutForm" novalidate>
+            <h2>Delivery Details</h2>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-name">Full name <span aria-hidden="true">*</span></label>
+                <input type="text" id="f-name" name="name" autocomplete="name" placeholder="e.g. Ama Mensah" required>
+                <p class="field-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone number <span aria-hidden="true">*</span></label>
+                <input type="tel" id="f-phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="e.g. 024 123 4567" required>
+                <p class="field-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-email">Email <small>(optional)</small></label>
+              <input type="email" id="f-email" name="email" autocomplete="email" placeholder="you@example.com">
+              <p class="field-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-address">Delivery address <span aria-hidden="true">*</span></label>
+              <textarea id="f-address" name="address" rows="2" autocomplete="street-address" placeholder="Street, landmark, area…" required></textarea>
+              <p class="field-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-city">City / Location <span aria-hidden="true">*</span></label>
+              <input type="text" id="f-city" name="city" autocomplete="address-level2" placeholder="e.g. Accra — Osu" required>
+              <p class="field-error"></p>
+            </div>
+
+            <fieldset class="field">
+              <legend>Payment method</legend>
+
+              <label class="pay-option selected">
+                <input type="radio" name="pay" value="Cash on Delivery" checked>
+                <span class="pay-ic" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="6.5" width="19" height="11" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M6.2 10v.01M17.8 14v.01"/></svg>
+                </span>
+                <span class="pay-txt">
+                  <strong>Cash on Delivery</strong>
+                  <small>Pay the rider when your order arrives. Cash or mobile money.</small>
+                </span>
+              </label>
+
+              <label class="pay-option disabled">
+                <input type="radio" name="pay" value="Mobile Money" disabled>
+                <span class="pay-ic" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l1.6 4.6L8.2 10a12.5 12.5 0 0 0 5.8 5.8l1.4-2.4L20 15v4a1.6 1.6 0 0 1-1.8 1.6C10.2 19.8 4.2 13.8 3.4 5.8A1.6 1.6 0 0 1 5 4z"/></svg>
+                </span>
+                <span class="pay-txt">
+                  <strong>Mobile Money</strong><em class="tag-soon">Coming soon</em>
+                  <small>Online payment is a planned upgrade — we'll enable it soon.</small>
+                </span>
+              </label>
+            </fieldset>
+
+            <button type="submit" class="btn btn-volt btn-lg btn-block" id="placeOrder">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.44-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.7.3 1.26.49 1.7.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.18-1.42-.08-.12-.27-.2-.57-.34zM12.05 21.7h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.22-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 9.88 9.89c0 5.45-4.44 9.89-9.89 9.89zm8.42-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.44h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.48-8.4z"/></svg>
+              Place Order via WhatsApp
+            </button>
+            <p class="form-note">You'll be redirected to WhatsApp with your order pre-filled. No payment is taken on this site.</p>
+          </form>
+
+          <aside class="summary" aria-label="Order summary">
+            <h2 class="sum-title">Your Order</h2>
+            <div class="sum-items" id="sum-items"></div>
+            <div class="sum-row"><span>Subtotal</span><span class="mono" id="co-sub">—</span></div>
+            <div class="sum-row"><span>Delivery</span><span class="mono" id="co-del">—</span></div>
+            <div class="sum-row sum-total"><span>Total</span><span class="mono" id="co-total">—</span></div>
+            <p class="sum-note">Delivery: 24–48 hours in Accra · 2–4 days nationwide. Pay on delivery or via WhatsApp confirmation.</p>
+          </aside>
+        </div>
+      </div>
+
+      <!-- ================= Empty cart guard ================= -->
+      <div class="empty" id="checkout-empty" hidden>
+        <div class="empty-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.3 8h11.4l-.9 12a1 1 0 0 1-1 .9H8.2a1 1 0 0 1-1-.9l-.9-12z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></svg>
+        </div>
+        <h3>Nothing to check out</h3>
+        <p>Your cart is empty. Add a pair or two first — your future feet will thank you.</p>
+        <a class="btn btn-primary btn-lg" href="shop.html">Shop the Collection</a>
+      </div>
+
+      <!-- ================= Order success ================= -->
+      <section class="success-panel" id="order-success" hidden aria-live="polite">
+        <div class="success-ic" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5 10-11"/></svg>
+        </div>
+        <h2>Order on its way!</h2>
+        <p class="order-ref" id="successRef"></p>
+        <p>
+          We've opened WhatsApp with your complete order (<span id="successCount"></span>,
+          <span id="successTotal"></span>) — just tap <strong>Send</strong>.
+          Our team will confirm availability and your delivery time shortly.
+        </p>
+        <div class="success-btns">
+          <a class="btn btn-primary" href="shop.html">Continue Shopping</a>
+          <a class="btn btn-outline" href="index.html">Back to Home</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

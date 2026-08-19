@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Sneakers | KicksHub Ghana</title>
+  <meta name="description" content="Browse the full KicksHub sneaker collection. Search by name, filter by category and price, and sort by featured, price or newest. Authentic sneakers delivered across Ghana.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KicksHub">
+  <meta property="og:title" content="Shop Sneakers | KicksHub">
+  <meta property="og:description" content="Search, filter and sort the full collection — authentic sneakers delivered across Ghana.">
+  <meta property="og:image" content="https://images.pexels.com/photos/13807630/pexels-photo-13807630.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=630">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141519'/%3E%3Crect x='9' y='9' width='46' height='46' rx='9' fill='%23d8f23a'/%3E%3Ctext x='32' y='45' font-family='Arial Black, Arial' font-size='34' font-weight='900' text-anchor='middle' fill='%23141519'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header" data-active="shop"></div>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="crumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page">Shop</span>
+      </nav>
+
+      <header class="page-head" data-reveal>
+        <h1>Shop</h1>
+        <p>The full collection — every pair authentic, every price honest.</p>
+      </header>
+
+      <p class="grid-count" id="grid-count" aria-live="polite"></p>
+
+      <div class="toolbar" data-reveal>
+        <div class="toolbar-search">
+          <span class="ts-ic" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+          </span>
+          <label class="sr-only" for="shopSearch">Search products</label>
+          <input type="search" id="shopSearch" placeholder="Search sneakers, categories…" autocomplete="off">
+        </div>
+        <div class="toolbar-controls">
+          <label class="sr-only" for="priceFilter">Filter by price</label>
+          <select id="priceFilter" aria-label="Filter by price">
+            <option value="all">All prices</option>
+            <option value="u500">Under GH₵ 500</option>
+            <option value="r500">GH₵ 500 – 999</option>
+            <option value="r1000">GH₵ 1,000 – 1,499</option>
+            <option value="o1500">GH₵ 1,500 +</option>
+          </select>
+          <label class="sr-only" for="sortSelect">Sort products</label>
+          <select id="sortSelect" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="newest">Newest first</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+    </div>
+
+    <div class="container">
+      <div class="product-grid" id="product-grid"></div>
+
+      <div class="empty" id="shop-empty" hidden>
+        <div class="empty-icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>
+        </div>
+        <h3>No kicks found</h3>
+        <p id="shop-empty-msg">Try a different search or clear the filters.</p>
+        <button type="button" class="btn btn-primary" id="clearFilters">Clear all filters</button>
+      </div>
+
+      <div class="shop-foot-note">
+        <span>Can't find your size or style? We source rare pairs on request.</span>
+        <a href="#" data-wa="Hello KicksHub, I'm looking for a sneaker that's not in the store. Can you source it for me?">Ask on WhatsApp</a>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>
